@@ -18,7 +18,7 @@ jobs:
 
       - uses: actions/setup-python@57ded4d7d5e986d7296eab16560982c6dd7c923b
         with:
-          python-version: "3.9"
+          python-version: "3.12"
           check-latest: true
 
       - name: Set up chart-testing
